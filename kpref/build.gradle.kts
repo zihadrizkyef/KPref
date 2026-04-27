@@ -27,5 +27,6 @@ dependencies {
     implementation(libs.androidx.appcompat)
     implementation(libs.gson)
 
-    testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.runner)
+    androidTestImplementation(libs.androidx.junit)
 }
