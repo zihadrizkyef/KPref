@@ -11,8 +11,6 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class FloatPrefTest {
     private class MyFloatPref : KPref() {
-        override var prefName = "test_${System.nanoTime()}"
-
         var score by floatPref(999.34F)
     }
 

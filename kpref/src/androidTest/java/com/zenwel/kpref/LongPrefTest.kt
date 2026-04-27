@@ -11,8 +11,6 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class LongPrefTest {
     private class MyLongPref : KPref() {
-        override var prefName = "test_${System.nanoTime()}"
-
         var score by longPref(999L)
     }
 

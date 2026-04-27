@@ -12,8 +12,6 @@ import org.junit.runner.RunWith
 class BooleanPrefTest {
 
     private class MyBooleanPref : KPref() {
-        override var prefName = "test_${System.nanoTime()}"
-
         var isFollow by booleanPref(true)
         var isLogin by booleanPref(false)
     }

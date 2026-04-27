@@ -10,8 +10,6 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class IntPrefTest {
     private class MyIntPref : KPref() {
-        override var prefName = "test_${System.nanoTime()}"
-
         var age by intPref(999)
     }
 
