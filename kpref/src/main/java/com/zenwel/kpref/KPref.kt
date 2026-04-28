@@ -39,7 +39,7 @@ abstract class KPref {
     fun stringPref(default: String, key: String? = null): IPropertyPreferences<String> =
         StringPreferences(defaultValue = default, key = key)
 
-    fun stringNullablePref(default: String, key: String? = null): IPropertyPreferences<String?> =
+    fun stringNullablePref(key: String? = null): IPropertyPreferences<String?> =
         StringNullablePreferences(key = key)
 
     inline fun <reified T : Any> gsonPref(
